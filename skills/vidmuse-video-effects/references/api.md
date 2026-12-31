@@ -6,7 +6,7 @@
 
 - 固定访问 `https://vidmuse-api-stg.huiheoa.com:9100/api/v1/effects/`。移除旧版 VIDMUSE_EFFECTS_URL 和 VIDMUSE_EFFECTS_TOKEN 配置后使用。禁止将共享凭证转发到其他地址。
 - 主动提交使用同级 vidmuse-auth 续期。查询和下载不延长空闲时间，同一命令内复用访问令牌。禁止定时保活、记录令牌或在命令行传递凭据。
-- 401 请用户在本机终端重新登录，403 核对企业和工作台权限。health 返回 404 时先检查网关路由，503 请稍后查询。勿自动重发写请求或回退到本地 CLI。
+- 业务接口返回 401 时运行同级认证技能的 `python3 scripts/auth.py ensure` 核对会话，403 核对企业和工作台权限。health 返回 404 时先检查网关路由，503 请稍后查询。勿自动重发写请求或回退到本地 CLI。
 
 ## 查询和编辑
 

@@ -5,7 +5,7 @@ description: 使用 VidMuse STG 生成 TTS 口播、广告配音、视频旁白�
 
 # VidMuse 口播生成
 
-本地列表与试听只需 Python 3.9+，无需登录或联网。合成和取回使用 [tts.py](scripts/tts.py) 和同级 [vidmuse-auth](../vidmuse-auth/SKILL.md)。需要 macOS、Python 3.9+ 和 STG 工作台权限。固定使用 `https://vidmuse-api-stg.huiheoa.com:9100`。未登录时请用户在自己的终端登录，或双击同级 vidmuse-auth 目录的登录.command。不要索取密码或令牌。
+本地列表与试听只需 Python 3.9+，无需登录或联网。合成和取回使用 [tts.py](scripts/tts.py) 和同级 [vidmuse-auth](../vidmuse-auth/SKILL.md)。需要 macOS、Python 3.9+ 和 STG 工作台权限。固定使用 `https://vidmuse-api-stg.huiheoa.com:9100`。在线脚本未登录或刷新会话失效时自动打开终端，提醒用户登录并选择企业，额外预留 5 分钟等待原命令继续，不重复合成。不要索取密码或令牌。
 
 ## 音轨范围
 

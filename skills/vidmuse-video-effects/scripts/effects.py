@@ -264,7 +264,7 @@ if __name__ == '__main__':
     try:
         sys.exit(main())
     except HTTPError as e:
-        hints = {401:'请在终端通过 vidmuse-auth/scripts/auth.py login 重新登录 STG',403:'请确认当前企业和工作台权限',404:'资源不存在或无权访问，health 失败请检查 STG 网关',503:'服务暂不可用，请稍后查询',
+        hints = {401:'请通过 vidmuse-auth/scripts/auth.py ensure 核对 STG 会话',403:'请确认当前企业和工作台权限',404:'资源不存在或无权访问，health 失败请检查 STG 网关',503:'服务暂不可用，请稍后查询',
                  409:'项目使用中或文件冲突，请稍后检查',413:'上传内容过大',429:'队列或预览已满，稍后重试'}
         emit({'HTTP':e.code,'提示':hints.get(e.code,'请检查参数、服务状态及任务结果')})
         sys.exit(1)
