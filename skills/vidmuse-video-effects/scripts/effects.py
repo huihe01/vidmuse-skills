@@ -91,7 +91,7 @@ def remote(path):
     return quote(path, safe='/')
 
 
-def download(url, dest, force):
+def download(url, dest, force, expected=None):
     dest = Path(dest)
     if dest.exists() and not force:
         raise ValueError('文件已存在，换一个路径或确认后传 --force')
@@ -102,7 +102,7 @@ def download(url, dest, force):
             with request(url) as response:
                 shutil.copyfileobj(response, f)
                 size = response.headers.get('Content-Length')
-            if not f.tell() or (size and int(size) != f.tell()):
+            if not f.tell() or (size and int(size) != f.tell()) or (expected is not None and expected != f.tell()):
                 raise ValueError('下载不完整')
             f.close()
             tmp.replace(dest)
@@ -137,8 +137,15 @@ def task(tid, args):
             if not url.startswith(path + '/files/'):
                 raise ValueError('返回的文件不属于当前任务')
             filename = url[len(path + '/files/'):]
-            saved.append(download(path + '/files/' + remote(filename), Path(args.out) / filename, args.force))
+            expected = result['bytes'] if data['kind'] == 'render' else None
+            saved.append(download(path + '/files/' + remote(filename), Path(args.out) / filename, args.force, expected))
         data['本地文件'] = saved
+        if saved and args.cleanup and data['kind'] in ('snapshot', 'render'):
+            try:
+                api('/v1/projects/' + ident(data['projectId']), 'DELETE')
+                data['项目已清理'] = True
+            except (OSError, ValueError):
+                data['提示'] = '下载成功，未确认清理，闲置一小时后自动回收'
     emit(data)
     if data['kind'] in ('lint', 'check') and data['status'] == 'complete':
         if result.get('ok') is not True or result.get('browserSkipped'):
@@ -162,6 +169,7 @@ def parser():
     add('detail', '查看组件清单及变量', 'name')
     add('projects', '列出项目')
     add('create', '用本地 HTML 新建项目', 'html')
+    add('cleanup', '删除整个临时项目及其所有结果', 'project')
     add('info', '列出项目文件', 'project')
     add('install', '从服务端组件库安装', 'project', 'name')
     add('put', '上传本地文件到指定项目路径', 'project', 'local', 'path')
@@ -178,6 +186,7 @@ def parser():
             s.add_argument('--async', dest='background', action='store_true', help='提交后立即返回任务 ID')
         s.add_argument('--timeout', type=int, default=960, help='等待秒数')
         if name in ('wait','snapshot','render'):
+            s.add_argument('--cleanup', action='store_true', help='全部下载成功后删除整个临时项目及所有任务')
             s.add_argument('--out', help='下载结果到目录')
             s.add_argument('--force', action='store_true', help='允许覆盖同名文件')
     g = commands['snapshot'].add_mutually_exclusive_group()
@@ -189,13 +198,15 @@ def parser():
     r.add_argument('--quality', choices=['draft','standard','high'], default='standard')
     r.add_argument('--fps', type=int, default=30)
     r.add_argument('--variables', help='变量 JSON 文件路径')
-    p.set_defaults(out=None, force=False)
+    p.set_defaults(out=None, force=False, cleanup=False)
     return p
 
 
 def main():
     a = parser().parse_args()
     cmd = a.cmd
+    if a.cleanup and not a.out:
+        raise ValueError('--cleanup 需要同时指定 --out')
     projects = '/v1/projects'
     if hasattr(a, 'project'):
         root = projects + '/' + ident(a.project)
@@ -209,6 +220,8 @@ def main():
         emit(api(projects))
     elif cmd == 'create':
         emit(api(projects, 'POST', {'html':Path(a.html).read_text(encoding='utf8')}))
+    elif cmd == 'cleanup':
+        emit(api(root, 'DELETE'))
     elif cmd == 'info':
         emit(api(root))
     elif cmd == 'install':
@@ -252,7 +265,7 @@ if __name__ == '__main__':
         sys.exit(main())
     except HTTPError as e:
         hints = {401:'请在终端通过 vidmuse-auth/scripts/auth.py login 重新登录 STG',403:'请确认当前企业和工作台权限',404:'资源不存在或无权访问，health 失败请检查 STG 网关',503:'服务暂不可用，请稍后查询',
-                 409:'文件冲突或预览已开启，请先查看现有内容',413:'上传内容过大',429:'队列或预览已满，稍后重试'}
+                 409:'项目使用中或文件冲突，请稍后检查',413:'上传内容过大',429:'队列或预览已满，稍后重试'}
         emit({'HTTP':e.code,'提示':hints.get(e.code,'请检查参数、服务状态及任务结果')})
         sys.exit(1)
     except (URLError, TimeoutError):
