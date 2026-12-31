@@ -1,0 +1,16 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "vidmuse-credential"
+description = "Hardcoded VidMuse credential"
+regex = '''(?i)vidmuse[_-]?(?:(?:access|refresh|session)[_-]?)?(?:token|secret|api[_-]?key|password)["']?\s*[:=]\s*["']?([a-z0-9._~+/-]{12,}={0,2})'''
+secretGroup = 1
+entropy = 0
+
+[[rules]]
+id = "private-env-file"
+description = "Non-template environment file"
+path = '''(^|/)\.env(\.[^/]+)?$'''
+[[rules.allowlists]]
+paths = ['''(^|/)\.env\.(example|sample|template)$''']
