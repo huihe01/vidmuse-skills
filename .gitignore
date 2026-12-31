@@ -1,0 +1,29 @@
+# macOS and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.venv/
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Python and Node.js
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+
+# Local runs (keep packaged media under skills/*/assets/)
+*.log
+/output/
+/outputs/
+/tmp/

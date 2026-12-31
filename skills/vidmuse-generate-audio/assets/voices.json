@@ -1,0 +1,1191 @@
+[
+  {
+    "name": "直率英子",
+    "file": "直率英子.wav",
+    "description": "声音明亮，咬字有力，像熟人直接提醒你。开场强调劝阻词，讲到优惠条件时放慢。",
+    "marketing_goals": [
+      "吸引停留",
+      "促进转化"
+    ],
+    "product_categories": [
+      "食品饮料",
+      "日用百货",
+      "快消品"
+    ],
+    "creative_types": [
+      "真人口播",
+      "避坑推荐",
+      "促销带货",
+      "价格对比"
+    ],
+    "hook_types": [
+      "劝阻式",
+      "反常识",
+      "利益前置"
+    ],
+    "selling_point_types": [
+      "价格优势",
+      "优惠机制",
+      "性价比"
+    ],
+    "audience": [
+      "价格敏感型",
+      "实用消费型"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "高端品牌叙事",
+      "专业科普",
+      "温情故事"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "犀利吐槽",
+      "输出个人观点"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "犀利",
+      "直接",
+      "不满"
+    ],
+    "aliases": [
+      "英子"
+    ]
+  },
+  {
+    "name": "娱乐扒妹",
+    "file": "娱乐扒妹.wav",
+    "description": "音调上扬，节奏轻快，像忍不住要把新发现告诉朋友。揭晓答案前稍作停顿。",
+    "marketing_goals": [
+      "吸引停留",
+      "激发好奇"
+    ],
+    "product_categories": [
+      "美妆",
+      "零食",
+      "潮玩"
+    ],
+    "creative_types": [
+      "爆料揭秘",
+      "反转剧情",
+      "热点种草"
+    ],
+    "hook_types": [
+      "悬念提问",
+      "意外发现",
+      "反转揭晓"
+    ],
+    "selling_point_types": [
+      "新品亮点",
+      "隐藏用法",
+      "包装巧思"
+    ],
+    "audience": [
+      "追新尝鲜型",
+      "热点关注者"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "严肃声明",
+      "复杂参数讲解",
+      "克制的品牌独白"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "娱乐八卦",
+      "明星资讯"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "好奇",
+      "兴奋",
+      "活泼"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "小姐姐",
+    "file": "小姐姐.wav",
+    "description": "语气柔和明快，像日常聊天。用具体的生活场景引入，轻轻带出使用感受。",
+    "marketing_goals": [
+      "建立信任",
+      "激发购买兴趣"
+    ],
+    "product_categories": [
+      "护肤",
+      "个护",
+      "家居"
+    ],
+    "creative_types": [
+      "好物分享",
+      "使用体验",
+      "日常推荐"
+    ],
+    "hook_types": [
+      "生活切片",
+      "小困扰引入",
+      "日常习惯"
+    ],
+    "selling_point_types": [
+      "使用感受",
+      "便捷性",
+      "舒适度"
+    ],
+    "audience": [
+      "注重日常体验者",
+      "轻度尝鲜型"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "强势催单",
+      "夸张争吵",
+      "权威宣讲"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "日常推荐",
+      "轻松分享"
+    ],
+    "editing_source": "补充建议",
+    "emotion_tags": [
+      "轻快",
+      "温柔",
+      "亲切"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "真人播客女",
+    "file": "真人播客女.mp3",
+    "description": "音色自然，停连明显，像坐在对面讲亲身经历。先共情再解释，给关键判断留出停顿。",
+    "marketing_goals": [
+      "建立信任",
+      "消除顾虑"
+    ],
+    "product_categories": [
+      "母婴",
+      "健康食品",
+      "品质消费"
+    ],
+    "creative_types": [
+      "经验分享",
+      "深度测评",
+      "口碑讲述"
+    ],
+    "hook_types": [
+      "痛点共鸣",
+      "真实问题",
+      "选择困惑"
+    ],
+    "selling_point_types": [
+      "选择依据",
+      "配料对比",
+      "使用细节"
+    ],
+    "audience": [
+      "谨慎决策型",
+      "重视品质者"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "高声叫卖",
+      "密集促销",
+      "戏剧化反串"
+    ],
+    "editing_category": "治愈叙事",
+    "scenes": [
+      "经验分享",
+      "情感共鸣"
+    ],
+    "editing_source": "补充建议",
+    "emotion_tags": [
+      "真诚",
+      "共情",
+      "平和"
+    ],
+    "aliases": [
+      "真人女博客"
+    ]
+  },
+  {
+    "name": "台湾男生",
+    "file": "台湾男生.wav",
+    "description": "语气松弛，语尾轻，适合边体验边讲。用场景细节引出产品带来的便利。",
+    "marketing_goals": [
+      "建立信任",
+      "激发购买兴趣"
+    ],
+    "product_categories": [
+      "咖啡",
+      "数码",
+      "休闲食品"
+    ],
+    "creative_types": [
+      "生活方式",
+      "沉浸体验",
+      "轻测评"
+    ],
+    "hook_types": [
+      "场景代入",
+      "随手实测",
+      "体验前后对比"
+    ],
+    "selling_point_types": [
+      "风味",
+      "设计感",
+      "上手体验"
+    ],
+    "audience": [
+      "重视生活品质者",
+      "体验导向型"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "高压催单",
+      "强烈冲突",
+      "密集报价"
+    ],
+    "editing_category": "治愈叙事",
+    "scenes": [
+      "生活方式",
+      "沉浸体验"
+    ],
+    "editing_source": "补充建议",
+    "emotion_tags": [
+      "松弛",
+      "自然",
+      "亲切"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "熊二",
+    "file": "熊二.wav",
+    "description": "声音厚实，语气活泼带喜感。用出人意料的反应抓住注意力，笑点后说清卖点。",
+    "marketing_goals": [
+      "吸引停留",
+      "强化记忆"
+    ],
+    "product_categories": [
+      "零食",
+      "玩具",
+      "趣味用品"
+    ],
+    "creative_types": [
+      "搞笑剧情",
+      "夸张演绎",
+      "互动对话"
+    ],
+    "hook_types": [
+      "误会开场",
+      "夸张反应",
+      "问答反转"
+    ],
+    "selling_point_types": [
+      "趣味玩法",
+      "口感反差",
+      "出乎意料的功能"
+    ],
+    "audience": [
+      "娱乐内容偏好者",
+      "好奇尝鲜型"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "严肃科普",
+      "高端质感叙事",
+      "复杂优惠规则"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "通用",
+      "轻松日常内容"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "轻松",
+      "欢乐",
+      "憨厚"
+    ],
+    "aliases": [
+      "憨熊"
+    ]
+  },
+  {
+    "name": "皇上",
+    "file": "皇上.wav",
+    "description": "声线低沉，停顿分明。适合用郑重语气讲生活小事，靠角色反差让人记住产品。",
+    "marketing_goals": [
+      "吸引停留",
+      "强化记忆"
+    ],
+    "product_categories": [
+      "国潮食品",
+      "茶饮",
+      "礼盒"
+    ],
+    "creative_types": [
+      "古装剧情",
+      "反差带货",
+      "趣味叫卖"
+    ],
+    "hook_types": [
+      "角色命令",
+      "古今反差",
+      "戏剧质问"
+    ],
+    "selling_point_types": [
+      "礼赠场景",
+      "仪式感",
+      "传统风味"
+    ],
+    "audience": [
+      "国风内容爱好者",
+      "礼赠消费型"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "日常素人证言",
+      "快速连续报价",
+      "正式专业背书"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "日常吐槽",
+      "搞笑整活"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "郑重",
+      "反差",
+      "诙谐"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "紫薇",
+    "file": "紫薇.wav",
+    "description": "语调起伏明显，带戏剧感。用委屈、惊喜或疑问起势，转折处再突出产品。",
+    "marketing_goals": [
+      "吸引停留",
+      "情绪共鸣",
+      "强化记忆"
+    ],
+    "product_categories": [
+      "美妆",
+      "服饰",
+      "礼品"
+    ],
+    "creative_types": [
+      "情景短剧",
+      "情绪反转",
+      "角色演绎"
+    ],
+    "hook_types": [
+      "情感冲突",
+      "委屈反问",
+      "惊喜反转"
+    ],
+    "selling_point_types": [
+      "外观变化",
+      "礼赠心意",
+      "场景氛围"
+    ],
+    "audience": [
+      "短剧观众",
+      "情感消费型"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "硬核参数测评",
+      "平淡说明书式口播",
+      "理性比价"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "委屈诉苦",
+      "心酸",
+      "吐槽"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "委屈",
+      "心酸",
+      "诉苦"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "如来佛祖",
+    "file": "如来佛祖.wav",
+    "description": "把麻烦事讲得云淡风轻，揭晓解决办法前停一拍。",
+    "marketing_goals": [
+      "吸引停留",
+      "强化记忆"
+    ],
+    "product_categories": [
+      "日用百货",
+      "家居"
+    ],
+    "creative_types": [
+      "反差短剧",
+      "趣味演示"
+    ],
+    "hook_types": [
+      "反常识",
+      "一本正经"
+    ],
+    "selling_point_types": [
+      "省心",
+      "操作简单"
+    ],
+    "audience": [
+      "偏爱幽默的观众"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "严肃声明",
+      "快速报数"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "摆烂吐槽",
+      "反差玩梗"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "淡定",
+      "反差",
+      "戏谑"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "容嬷嬷",
+    "file": "容嬷嬷.wav",
+    "description": "从生活小摩擦切入，冲突后放缓语气讲清解决办法。",
+    "marketing_goals": [
+      "吸引停留",
+      "引发共鸣"
+    ],
+    "product_categories": [
+      "家清",
+      "厨房用品"
+    ],
+    "creative_types": [
+      "家庭短剧",
+      "痛点演示"
+    ],
+    "hook_types": [
+      "冲突对白",
+      "质问"
+    ],
+    "selling_point_types": [
+      "去污便利",
+      "节省时间"
+    ],
+    "audience": [
+      "家庭采购者"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "温柔陪伴",
+      "正式道歉"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "生气吐槽",
+      "生活化矛盾剧情"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "生气",
+      "不满",
+      "辛辣"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "咆哮哥",
+    "file": "咆哮哥.wav",
+    "description": "用短促的情绪爆发点出痛点，说明条件时收住音量。",
+    "marketing_goals": [
+      "吸引停留"
+    ],
+    "product_categories": [
+      "游戏",
+      "零食"
+    ],
+    "creative_types": [
+      "夸张反应",
+      "反转短剧"
+    ],
+    "hook_types": [
+      "强烈感叹",
+      "意外反转"
+    ],
+    "selling_point_types": [
+      "体验反差",
+      "限时活动"
+    ],
+    "audience": [
+      "喜欢高能短剧的观众"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "长篇讲解",
+      "睡前内容"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "崩溃抓狂",
+      "高强度",
+      "吐槽"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "抓狂",
+      "崩溃",
+      "激动"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "TVB 女声",
+    "file": "TVB 女声.wav",
+    "description": "以无奈的反问带出生活困扰，转折处留出反应时间。",
+    "marketing_goals": [
+      "引发共鸣",
+      "吸引停留"
+    ],
+    "product_categories": [
+      "个护",
+      "家居"
+    ],
+    "creative_types": [
+      "生活短剧",
+      "情景吐槽"
+    ],
+    "hook_types": [
+      "尴尬场面",
+      "反问"
+    ],
+    "selling_point_types": [
+      "解决困扰",
+      "使用便利"
+    ],
+    "audience": [
+      "都市生活人群"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "庄重品牌宣言",
+      "技术参数密集"
+    ],
+    "editing_category": "吐槽无语",
+    "scenes": [
+      "无奈尴尬",
+      "无力感",
+      "吐槽"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "无奈",
+      "尴尬",
+      "自嘲"
+    ],
+    "aliases": [
+      "TVB女声"
+    ]
+  },
+  {
+    "name": "八戒",
+    "file": "八戒.wav",
+    "description": "用期待的口吻引出食物，描述口感时留出品尝节奏。",
+    "marketing_goals": [
+      "激发购买兴趣"
+    ],
+    "product_categories": [
+      "零食",
+      "餐饮"
+    ],
+    "creative_types": [
+      "美食分享",
+      "趣味试吃"
+    ],
+    "hook_types": [
+      "馋嘴独白",
+      "美食特写"
+    ],
+    "selling_point_types": [
+      "口感",
+      "分量"
+    ],
+    "audience": [
+      "美食爱好者"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "严肃科普",
+      "复杂优惠计算"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "美食吃货",
+      "轻松欢快"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "欢快",
+      "满足",
+      "逗趣"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "懒小羊",
+    "file": "懒小羊.wav",
+    "description": "先自嘲怕麻烦，再轻松说出省力的步骤。",
+    "marketing_goals": [
+      "引发共鸣"
+    ],
+    "product_categories": [
+      "方便食品",
+      "家居"
+    ],
+    "creative_types": [
+      "懒人攻略",
+      "日常短剧"
+    ],
+    "hook_types": [
+      "自嘲",
+      "怕麻烦"
+    ],
+    "selling_point_types": [
+      "省力",
+      "省时"
+    ],
+    "audience": [
+      "忙碌上班族"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "紧迫促销",
+      "正式公告"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "自嘲摆烂",
+      "俏皮感"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "慵懒",
+      "俏皮",
+      "自嘲"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "小孩",
+    "file": "小孩.wav",
+    "description": "用孩子视角提问，句子短一些，留出回应空间。",
+    "marketing_goals": [
+      "激发好奇",
+      "增强亲近感"
+    ],
+    "product_categories": [
+      "亲子用品",
+      "宠物用品"
+    ],
+    "creative_types": [
+      "亲子对白",
+      "萌宠拟人"
+    ],
+    "hook_types": [
+      "好奇提问",
+      "童言趣语"
+    ],
+    "selling_point_types": [
+      "趣味互动",
+      "陪伴体验"
+    ],
+    "audience": [
+      "家长",
+      "养宠家庭"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "成人专业背书",
+      "直接催购"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "亲子",
+      "萌宠",
+      "童趣内容"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "好奇",
+      "活泼",
+      "天真"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "奶音婴儿",
+    "file": "奶音婴儿.wav",
+    "description": "用简短的亲子互动表达感受，关键信息交给成人角色。",
+    "marketing_goals": [
+      "增强亲近感"
+    ],
+    "product_categories": [
+      "母婴用品",
+      "亲子玩具"
+    ],
+    "creative_types": [
+      "亲子互动",
+      "宝宝独白"
+    ],
+    "hook_types": [
+      "撒娇",
+      "呼唤"
+    ],
+    "selling_point_types": [
+      "陪伴",
+      "互动乐趣"
+    ],
+    "audience": [
+      "婴幼儿家长"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "长句参数",
+      "功效背书"
+    ],
+    "editing_category": "可爱活泼",
+    "scenes": [
+      "母婴",
+      "亲子题材"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "软萌",
+      "依恋",
+      "惊喜"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "曼波讲故事",
+    "file": "曼波讲故事.wav",
+    "description": "以打工人的一天串起细节，在烦恼转折处引出产品。",
+    "marketing_goals": [
+      "引发共鸣",
+      "建立信任"
+    ],
+    "product_categories": [
+      "办公用品",
+      "即食食品"
+    ],
+    "creative_types": [
+      "职场独白",
+      "日常分享"
+    ],
+    "hook_types": [
+      "生活切片",
+      "职场困扰"
+    ],
+    "selling_point_types": [
+      "便携",
+      "节省时间"
+    ],
+    "audience": [
+      "通勤上班族"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "严肃公告",
+      "夸张叫卖"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "打工独白",
+      "叙事分享"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "轻松",
+      "自嘲",
+      "亲切"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "译制片男",
+    "file": "译制片男.wav",
+    "description": "用纪录片口吻描述现象，分层解释原因和使用方法。",
+    "marketing_goals": [
+      "讲清卖点",
+      "建立信任"
+    ],
+    "product_categories": [
+      "数码",
+      "家电"
+    ],
+    "creative_types": [
+      "纪录片式解说",
+      "原理演示"
+    ],
+    "hook_types": [
+      "现象观察",
+      "知识提问"
+    ],
+    "selling_point_types": [
+      "技术原理",
+      "工艺"
+    ],
+    "audience": [
+      "重视原理的消费者"
+    ],
+    "recommended_speed": 1.2,
+    "avoid": [
+      "亲密私语",
+      "密集催单"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "科普",
+      "纪录片风格"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "沉稳",
+      "好奇",
+      "郑重"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "壮阔旁白",
+    "file": "壮阔旁白.wav",
+    "description": "先铺陈大场面，再落到具体细节。讲生活小事时可制造反差。",
+    "marketing_goals": [
+      "强化记忆",
+      "讲清卖点"
+    ],
+    "product_categories": [
+      "户外装备",
+      "汽车"
+    ],
+    "creative_types": [
+      "品牌故事",
+      "反差解说"
+    ],
+    "hook_types": [
+      "全景铺陈",
+      "宏大反差"
+    ],
+    "selling_point_types": [
+      "场景表现",
+      "制造工艺"
+    ],
+    "audience": [
+      "户外爱好者",
+      "品牌关注者"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "贴耳陪伴",
+      "琐碎优惠条款"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "干货知识",
+      "反差搞笑解说"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "庄重",
+      "激昂",
+      "反差"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "八卦营销号",
+    "file": "八卦营销号.wav",
+    "description": "用一个问题引出看点，揭晓时把产品信息单独说清。",
+    "marketing_goals": [
+      "吸引停留",
+      "激发好奇"
+    ],
+    "product_categories": [
+      "潮玩",
+      "美妆"
+    ],
+    "creative_types": [
+      "综艺盘点",
+      "亮点揭秘"
+    ],
+    "hook_types": [
+      "悬念提问",
+      "看点预告"
+    ],
+    "selling_point_types": [
+      "新品亮点",
+      "联名设计"
+    ],
+    "audience": [
+      "娱乐内容受众"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "严肃声明",
+      "未核实的传闻"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "综艺",
+      "娱乐八卦解说"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "好奇",
+      "兴奋",
+      "悬念"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "解说小帅",
+    "file": "解说小帅.wav",
+    "description": "从问题切入，按因果顺序解释，每段只强调一个结论。",
+    "marketing_goals": [
+      "讲清卖点",
+      "建立信任"
+    ],
+    "product_categories": [
+      "数码",
+      "家电"
+    ],
+    "creative_types": [
+      "事件复盘",
+      "对比测评"
+    ],
+    "hook_types": [
+      "问题引入",
+      "结果前置"
+    ],
+    "selling_point_types": [
+      "功能差异",
+      "使用方法"
+    ],
+    "audience": [
+      "理性比较型消费者"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "情绪哭诉",
+      "低声哄睡"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "各类科普",
+      "事件解说"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "理性",
+      "好奇",
+      "明快"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "默默讲电影",
+    "file": "默默讲电影.wav",
+    "description": "先说人物面临的难题，转折前稍停，再交代结果。",
+    "marketing_goals": [
+      "吸引停留",
+      "引发共鸣"
+    ],
+    "product_categories": [
+      "影音服务",
+      "运动装备"
+    ],
+    "creative_types": [
+      "剧情解说",
+      "励志故事"
+    ],
+    "hook_types": [
+      "人物困境",
+      "悬念开场"
+    ],
+    "selling_point_types": [
+      "场景价值",
+      "体验变化"
+    ],
+    "audience": [
+      "剧情爱好者"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "密集报数",
+      "逐步操作教学"
+    ],
+    "editing_category": "旁白解说",
+    "scenes": [
+      "剧情",
+      "励志影片解说"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "投入",
+      "悬念",
+      "振奋"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "刘语熙",
+    "file": "刘语熙.wav",
+    "description": "从具体的生活细节起笔，情绪逐步展开，结尾轻轻收束。",
+    "marketing_goals": [
+      "建立信任",
+      "引发共鸣"
+    ],
+    "product_categories": [
+      "礼品",
+      "家居"
+    ],
+    "creative_types": [
+      "温情故事",
+      "品牌叙事"
+    ],
+    "hook_types": [
+      "回忆切入",
+      "生活细节"
+    ],
+    "selling_point_types": [
+      "情感价值",
+      "陪伴体验"
+    ],
+    "audience": [
+      "注重情感体验的人群"
+    ],
+    "recommended_speed": 1.3,
+    "avoid": [
+      "强势叫卖",
+      "高频反转"
+    ],
+    "editing_category": "治愈叙事",
+    "scenes": [
+      "走心叙事",
+      "调动情绪共鸣"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "温暖",
+      "真诚",
+      "共情"
+    ],
+    "aliases": []
+  },
+  {
+    "name": "ASMR 女声",
+    "file": "ASMR 女声.wav",
+    "description": "用轻声短句描写触感和环境，保留字尾及自然停顿。",
+    "marketing_goals": [
+      "营造沉浸感"
+    ],
+    "product_categories": [
+      "寝具",
+      "香氛"
+    ],
+    "creative_types": [
+      "睡前分享",
+      "感官体验"
+    ],
+    "hook_types": [
+      "轻声邀请",
+      "场景代入"
+    ],
+    "selling_point_types": [
+      "触感",
+      "氛围"
+    ],
+    "audience": [
+      "喜欢安静内容的人群"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "高能促销",
+      "嘈杂场景"
+    ],
+    "editing_category": "治愈叙事",
+    "scenes": [
+      "沉浸式",
+      "舒缓",
+      "哄睡助眠"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "舒缓",
+      "轻柔",
+      "安静"
+    ],
+    "aliases": [
+      "ASMR女声"
+    ]
+  },
+  {
+    "name": "ASMR 男声",
+    "file": "ASMR 男声.wav",
+    "description": "用平稳语气引导听众放松，句间留白，避免突然加重音量。",
+    "marketing_goals": [
+      "营造沉浸感",
+      "建立亲近感"
+    ],
+    "product_categories": [
+      "家居",
+      "音频设备"
+    ],
+    "creative_types": [
+      "夜间陪伴",
+      "放松引导"
+    ],
+    "hook_types": [
+      "轻声问候",
+      "场景代入"
+    ],
+    "selling_point_types": [
+      "舒适感",
+      "听觉体验"
+    ],
+    "audience": [
+      "偏好舒缓叙事的人群"
+    ],
+    "recommended_speed": 1.0,
+    "avoid": [
+      "强冲突短剧",
+      "快速报数"
+    ],
+    "editing_category": "治愈叙事",
+    "scenes": [
+      "温和治愈",
+      "放松内容"
+    ],
+    "editing_source": "音色选择策略",
+    "emotion_tags": [
+      "温和",
+      "放松",
+      "安定"
+    ],
+    "aliases": [
+      "ASMR男声"
+    ]
+  }
+]
