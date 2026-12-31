@@ -13,37 +13,31 @@
 
 ## 安装 VidMuse 剪辑套件
 
-需要 Node.js 和 npx。已克隆仓库时，在仓库根目录运行以下命令。仅为 Codex 安装时可追加 `-a codex`。
+剪辑套件包含 `vidmuse-editor`、认证、转写、配音和视频特效。商品空镜复刻可独立使用。单独安装 `vidmuse-editor` 不会自动补齐其他技能。
 
-```sh
-./install-editor.sh
+### 方式一：交给 AI Agent 安装（推荐）
+
+将下面这句话复制给支持 Agent Skills、能读网页和执行终端命令的 Agent。
+
+```text
+请按照 https://raw.githubusercontent.com/huihe01/vidmuse-skills/main/INSTALL.md 为当前 Agent 全局安装 VidMuse 剪辑套件，验证 5 个技能并告诉我如何开始使用。
 ```
 
-无需克隆仓库，也可以直接从 GitHub 安装。
+如果 Agent 无法读取链接，可以把 [INSTALL.md](INSTALL.md) 的内容发给它。
+
+### 方式二：在终端手动安装
+
+先准备 Node.js、npx 和 Git。以下命令会跳过确认并全局安装，可能覆盖同名目录或链接。已有开发软链接时请使用方式三。
 
 ```sh
 npx --yes skills add huihe01/vidmuse-skills --skill vidmuse-editor vidmuse-auth vidmuse-asr vidmuse-generate-audio vidmuse-video-effects -g -y
 ```
 
-两种方式均全局安装主入口和四个配套技能，排除商品空镜复刻。单独指定 `--skill vidmuse-editor` 不会自动安装依赖。命令会跳过确认并可能覆盖同名安装，已有开发软链接时请沿用下方链接方式。
+仅为 Codex 安装时在末尾追加 `-a codex`。已克隆仓库时也可以在仓库根目录运行 `./install-editor.sh -a codex`。验证和故障排查见 [安装指南](INSTALL.md)。
 
-安装后可直接说「用 vidmuse-editor 把这段视频换成女声配音，加上同步的动态字幕」。在线功能需 macOS、Python 3.9+ 和 STG 工作台权限。本地剪切、拼接与检查需要 FFmpeg 和 ffprobe。使用 Codex 默认全局目录时，在本机终端登录。
+### 方式三：开发者软链接安装
 
-```sh
-python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" login
-```
-
-## 开发与独立使用
-
-支持 Agent Skills 的工具可按各自的安装方式加载 `skills/` 下的单个技能目录。商品空镜换品复刻也可在仓库根目录运行离线自测，需 Python 3.9+、FFmpeg 和 ffprobe。
-
-```sh
-python3 -I skills/vidmuse-broll-swap-product/scripts/selftest.py
-```
-
-### 链接到用户技能目录
-
-在仓库根目录运行以下命令，将各个 Skill 链接到当前用户的技能目录。已有的同名目录或链接会跳过，请检查提示，避免继续使用旧副本。
+在 macOS 或 Linux 上克隆仓库，进入仓库根目录。以下命令将仓库中所有技能（含商品空镜复刻）链接到用户目录，修改源码后无需重新复制。已有的同名目录或链接会跳过，请核对其来源。
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
@@ -58,12 +52,24 @@ for src in "$PWD"/skills/*; do
 done
 ```
 
-商品空镜换品复刻使用独立的[模型配置](skills/vidmuse-broll-swap-product/references/视频模型配置.md)，离线自测无需登录。
+## 首次使用
 
-转写、配音和视频特效从同级的 `vidmuse-auth` 读取登录状态。首次使用前，在本机终端登录。
+重新打开 Agent 会话，试着说「使用 vidmuse-editor 介绍你的剪辑能力，暂时不要提交任务」。
+
+在线功能需要 macOS、Python 3.9+ 和 STG 工作台权限。本地剪切、拼接与检查需要 FFmpeg 和 ffprobe。使用 Codex 默认全局目录时，首次调用在线功能前请在本机终端登录。
 
 ```sh
-python3 skills/vidmuse-auth/scripts/auth.py login
+python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" login
+```
+
+登录后可以说「用 vidmuse-editor 把这段视频换成女声配音，加上同步的动态字幕」。
+
+## 独立使用商品空镜复刻
+
+商品空镜换品复刻使用独立的[模型配置](skills/vidmuse-broll-swap-product/references/视频模型配置.md)。在仓库根目录运行离线自测需要 Python 3.9+、FFmpeg 和 ffprobe，无需登录。
+
+```sh
+python3 -I skills/vidmuse-broll-swap-product/scripts/selftest.py
 ```
 
 ## 更新与维护
