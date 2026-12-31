@@ -11,7 +11,7 @@ description: 使用 VidMuse ASR 转写本地音视频并由当前大模型校对
 
 在 macOS 上使用 Python 3 标准库，将本技能与 [vidmuse-auth](../vidmuse-auth/SKILL.md) 放在同一父目录。两者共用本机的 STG 会话。无需浏览器、扩展或环境变量。
 
-首次使用或会话失效时，请用户在自己的终端从本技能目录运行 `python3 ../vidmuse-auth/scripts/auth.py login`，选择有工作台权限的企业。需要核对当前账号和企业时，运行 `python3 ../vidmuse-auth/scripts/auth.py status`。不要在对话中索要密码或令牌。
+直接运行转写脚本。未登录或刷新会话失效时，[认证技能](../vidmuse-auth/SKILL.md) 自动打开终端。提醒用户在终端完成登录并选择企业，保留原进程等待自动继续，额外预留 5 分钟。需要核对当前账号和企业时，运行 `python3 ../vidmuse-auth/scripts/auth.py status`。不要在对话中索要密码或令牌。
 
 脚本在校验文件后、上传前向 STG 校验并续期会话。认证失败会停止。只在用户发起转写时运行，不要用它定时保活。
 

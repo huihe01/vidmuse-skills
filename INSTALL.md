@@ -38,15 +38,19 @@ npx --yes skills add huihe01/vidmuse-skills --skill vidmuse-editor vidmuse-auth 
 
 若混用了软链接和复制安装，检查转写、配音、特效脚本解析软链接后的技能父目录下是否也有 `vidmuse-auth/scripts/vidmuse_auth.py`。找不到时告知用户路径冲突，建议按 README 统一使用开发软链接。
 
-## 4. 告知结果和首次使用方式
+## 4. 引导登录并验证会话
 
-报告安装范围、实际路径、已验证的技能和缺失依赖。提示用户新建会话，发送「使用 vidmuse-editor 介绍你的剪辑能力，暂时不要提交任务」。区分文件验证和在线服务验证。
-
-在线功能需要 macOS、Python 3.9+ 和 VidMuse STG 工作台权限。需要登录时，让用户在自己的终端运行以下命令并选择企业，按实际安装位置调整路径。不要向用户索取密码或令牌。本地剪切、拼接与检查需 FFmpeg 和 ffprobe。
+文件检查通过后（包括已装齐的情况），在 macOS 上主动执行下面的命令，使用实际安装路径，并预留至少 360 秒。用户明确只安装文件、仅离线测试或不登录时跳过。仅运行 npx 不会触发安装后登录。
 
 ```sh
-python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" login
+python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" ensure
 ```
+
+旧版认证技能若不支持 `ensure`，先说明需要更新 `vidmuse-auth`，不要覆盖已有开发链接。
+
+先提示用户「如果尚未登录，请在弹出的终端输入邮箱和密码并选择企业，完成后会自动继续」。命令会复用有效会话，或自动打开终端等待最多 5 分钟。等待原命令返回，不重复打开窗口，不在对话中索取凭证。无法打开终端时可让用户双击认证目录中的 `登录.command`，再用 `status` 验证。取消、超时或失败时报告安装与登录各自的状态，不自动重试。
+
+报告安装范围、实际路径、已验证的技能、登录状态和缺失依赖。提示用户新建会话，发送「使用 vidmuse-editor 介绍你的剪辑能力，暂时不要提交任务」。在线功能需要 macOS、Python 3.9+ 和 VidMuse STG 工作台权限。本地剪切、拼接与检查需 FFmpeg 和 ffprobe。
 
 ## 常见问题
 

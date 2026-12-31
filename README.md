@@ -56,10 +56,10 @@ done
 
 重新打开 Agent 会话，试着说「使用 vidmuse-editor 介绍你的剪辑能力，暂时不要提交任务」。
 
-在线功能需要 macOS、Python 3.9+ 和 STG 工作台权限。本地剪切、拼接与检查需要 FFmpeg 和 ffprobe。使用 Codex 默认全局目录时，首次调用在线功能前请在本机终端登录。
+在线功能需要 macOS、Python 3.9+ 和 STG 工作台权限。本地剪切、拼接与检查需要 FFmpeg 和 ffprobe。Agent 按安装指南操作时会检查登录。手动安装后首次执行在线任务时，缺少有效会话会自动打开 macOS 终端。请在终端输入邮箱、密码并选择企业，登录成功后原任务自动继续。使用 Codex 默认全局目录时也可以提前检查并登录。
 
 ```sh
-python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" login
+python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" ensure
 ```
 
 登录后可以说「用 vidmuse-editor 把这段视频换成女声配音，加上同步的动态字幕」。

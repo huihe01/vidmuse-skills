@@ -10,7 +10,7 @@ description: 使用 VidMuse 特效服务制作、修改、预览和渲染可编�
 ## 开始前
 
 - 从当前技能目录定位脚本。下文 `$FX` 是脚本绝对路径，`$P` 是 API 返回的项目 ID。常用安装路径为 `FX="$HOME/.agents/skills/vidmuse-video-effects/scripts/effects.py"`。工作文件放在用户项目目录，保留可编辑源码。
-- 需要 macOS、Python 3.9+ 和同级 [vidmuse-auth](../vidmuse-auth/SKILL.md)，与 ASR 和音频生成共用 STG 登录。先执行 `python3 "$FX" health`。登录失效时请用户在本机终端执行 `python3 "$HOME/.agents/skills/vidmuse-auth/scripts/auth.py" login`，选择有工作台权限的企业。不要索取密码或令牌。
+- 需要 macOS、Python 3.9+ 和同级 [vidmuse-auth](../vidmuse-auth/SKILL.md)，与 ASR 和音频生成共用 STG 登录。先执行 `python3 "$FX" health`。缺少会话或刷新失效时脚本自动打开终端，提醒用户登录并选择企业，额外预留 5 分钟等待原命令继续。不要索取密码或令牌。
 - 服务固定访问 STG 的 `https://vidmuse-api-stg.huiheoa.com:9100/api/v1/effects/`，无需启动本地服务。上传前确认用户授权将本次源码和素材发送至 STG。项目按企业和用户隔离。认证失败时停止，勿自动切换到本地或其他服务。详见 [调用说明](references/api.md)。
 - 以用户指定的画幅、时长和节奏为准。已有素材优先沿用其参数。新建横屏默认 1920×1080、30 fps，竖屏默认 1080×1920。不要擅自添加配音、音乐或字幕。需要转写或口播时可按需配合同级 vidmuse-asr、vidmuse-generate-audio。
 - 短特效直接制作。叙事长片先把镜头、文案、时长、素材和动效落点写入 SPEC.md。方向不明确时提供有实质差异的简短方案。用户已定方案或要求直接交付时继续执行。
