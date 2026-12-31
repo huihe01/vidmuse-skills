@@ -1,6 +1,6 @@
 # VidMuse Skills
 
-让 AI Agent 使用 VidMuse 完成语音转写、配音和视频特效制作。当前版本使用 VidMuse STG 测试环境，登录需要 macOS。
+让 AI Agent 使用 VidMuse 完成语音转写、配音和视频特效制作，也支持通过外部模型复刻商品空镜。当前版本使用 VidMuse STG 测试环境，登录需要 macOS。
 
 | Skill | 用途 |
 | --- | --- |
@@ -8,8 +8,17 @@
 | [vidmuse-asr](skills/vidmuse-asr/SKILL.md) | 转写音视频、校对文本、导出 SRT 或 VTT 字幕 |
 | [vidmuse-generate-audio](skills/vidmuse-generate-audio/SKILL.md) | 生成单人或多人配音、调整语速和节奏 |
 | [vidmuse-video-effects](skills/vidmuse-video-effects/SKILL.md) | 制作、预览和渲染 HTML 视频特效 |
+| [vidmuse-broll-swap-product](skills/vidmuse-broll-swap-product/SKILL.md) | 根据参考视频和新品图逐镜复刻商品空镜 |
 
-## 在 Codex 中使用
+## 使用方式
+
+支持 Agent Skills 的工具可按各自的安装方式加载 `skills/` 下的单个技能目录。商品空镜换品复刻也可在仓库根目录运行离线自测，需 Python 3.9+、FFmpeg 和 ffprobe。
+
+```sh
+python3 -I skills/vidmuse-broll-swap-product/scripts/selftest.py
+```
+
+### 链接到用户技能目录
 
 在仓库根目录运行以下命令，将各个 Skill 链接到当前用户的技能目录。已有的同名目录或链接会跳过，请检查提示，避免继续使用旧副本。
 
@@ -26,7 +35,9 @@ for src in "$PWD"/skills/*; do
 done
 ```
 
-首次使用前，在本机终端登录。其他三个 Skill 都从同级的 `vidmuse-auth` 读取登录状态。
+商品空镜换品复刻使用独立的[模型配置](skills/vidmuse-broll-swap-product/references/视频模型配置.md)，离线自测无需登录。
+
+转写、配音和视频特效从同级的 `vidmuse-auth` 读取登录状态。首次使用前，在本机终端登录。
 
 ```sh
 python3 skills/vidmuse-auth/scripts/auth.py login
